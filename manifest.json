@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Text-to-Speech Extension",
+  "version": "1.0",
+  "description": "Convert text to speech using VoiceRSS API",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_icon": "logo2.png",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "48": "logo2.png"
+  }
+}
